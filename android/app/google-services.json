@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "673455649649",
+    "project_id": "smart-fridge-12-2026",
+    "storage_bucket": "smart-fridge-12-2026.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:673455649649:android:33d0a954bff9db7f97fcd0",
+        "android_client_info": {
+          "package_name": "com.example.smart_fridge"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDYHv29Emh5vyRRsjS4kgOYjag0W2FrZag"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
